@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Casas - Corporación SH</title>
+  <style>
+    body { font-family: "Poppins", sans-serif; background-color: #f4f6f8; margin: 0; color: #333; }
+    header { background: linear-gradient(120deg,#2c3e50,#34495e); color:white; text-align:center; padding:2rem 1rem; }
+    header h1 { font-size:2rem; margin-bottom:0.3rem; }
+    header p { color:#dfe6e9; font-size:1.1rem; }
+    .catalogo { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1.5rem; padding:2rem; max-width:1300px; margin:auto; }
+    .casa { background:white; border-radius:12px; overflow:hidden; box-shadow:0 4px 15px rgba(0,0,0,0.1); transition: transform 0.3s ease; }
+    .casa:hover { transform: translateY(-6px); }
+    .imagenes { display:flex; overflow-x:auto; scroll-behavior: smooth; }
+    .imagenes img { width:100%; height:180px; object-fit:cover; flex-shrink:0; border-right:1px solid #eee; }
+    .info { padding:1rem; }
+    .info h2 { font-size:1.2rem; color:#2c3e50; margin:0 0 0.5rem 0; }
+    .info p { margin:0.3rem 0; font-size:0.95rem; }
+    .precio { font-weight:bold; color:#27ae60; margin-top:0.6rem; font-size:1.1rem; }
+    footer { background:#2c3e50; color:#fff; text-align:center; padding:1rem; font-size:0.9rem; margin-top:2rem; }
+    ::-webkit-scrollbar { height:8px; }
+    ::-webkit-scrollbar-thumb { background:#888; border-radius:4px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Corporación SH - Catálogo de Propiedades</h1>
+  <p>Propiedades entre $40.000 y $150.000 – Consulta la mejor opción para ti y tu familia</p>
+  <p style="font-weight:bold; color:#f1c40f; margin-top:0.5rem;">
+    ¡Ahora con financiamiento directo y cuotas accesibles con la tasa mas baja del mercado (4,2% anual)!
+  </p>
+</header>
+
+<section class="catalogo">
+
+  <!-- CASA 1 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa1/foto1.jpg" alt="">
+      <img src="imagenes/casa1/foto2.jpg" alt="">
+      <img src="imagenes/casa1/foto3.jpg" alt="">
+      <img src="imagenes/casa1/foto4.jpg" alt="">
+      <img src="imagenes/casa1/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa Rentera - Llano Grande</h2>
+      <p><b>Descripción:</b> 2 habitaciones • 2 baños • 254 m² </p>
+      <p>Independiente - Comercial</p>
+      <p class="precio">Precio: $98.000</p>
+      <p> <b> Entrada: $3.500  (Entrada Negociable)</b></p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $991</p>
+      <p>Cuotas mensuales: 18 años: $813</p>
+    </div>
+  </div>
+
+  <!-- CASA 2 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa2/foto1.jpg" alt="">
+      <img src="imagenes/casa2/foto2.jpg" alt="">
+      <img src="imagenes/casa2/foto3.jpg" alt="">
+      <img src="imagenes/casa2/foto4.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa Moderna - Conocoto</h2>
+      <p><b>Descripción:</b> 2 habitaciones • 2 baños • 63 m²</p>
+      <p>Urbanización privada</p>
+      <p class="precio">Precio: $50.900</p>
+      <p> <b> Entrada: $2.600 (Entrada Negociable) </b>  </p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $595 </p>
+      <p>Cuotas mensuales: 18 años: $488</p>
+    </div>
+  </div>
+
+  <!-- CASA 3 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa3/foto1.jpg" alt="">
+      <img src="imagenes/casa3/foto2.jpg" alt="">
+      <img src="imagenes/casa3/foto3.jpg" alt="">
+      <img src="imagenes/casa3/fofot4.jpg" alt="">
+      <img src="imagenes/casa3/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa Moderna - Carcelén</h2>
+      <p><b>Descripción:</b> 3 habitaciones • 2 baños • Patio con área BBQ • 135,71 m²</p>
+      <p>Independiente</p>
+      <p class="precio">Precio: $71.000</p>
+      <p><b> Entrada: $3.000 (Entrada Negociable) </b></p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $697</p>
+      <p>Cuotas mensuales: 18 años: $569</p>
+    </div>
+  </div>
+
+  <!-- CASA 4 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa4/foto1.jpg" alt="">
+      <img src="imagenes/casa4/foto2.jpg" alt="">
+      <img src="imagenes/casa4/foto3.jpg" alt="">
+      <img src="imagenes/casa4/foto4.jpg" alt="">
+      <img src="imagenes/casa4/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa Rústica - Lloa Sur</h2>
+      <p><b>Descripción:</b> 2 habitaciones • 1 baño • Patio y áreas verdes • 334 m²</p>
+      <p>Estilo rústico</p>
+      <p class="precio">Precio: $49.500</p>
+      <p><b>Entrada: $2.200 (Entrada Negociable)</b></p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $496</p>
+      <p>Cuotas mensuales: 18 años: $406</p>
+    </div>
+  </div>
+
+  <!-- CASA 5 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa5/foto1.jpg" alt="">
+      <img src="imagenes/casa5/foto2.jpg" alt="">
+      <img src="imagenes/casa5/foto3.jpg" alt="">
+      <img src="imagenes/casa5/foto4.jpg" alt="">
+      <img src="imagenes/casa5/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa Familiar - Sangolquí</h2>
+      <p><b>Descripción:</b> 3 habitaciones • 3 baños • 200 m² • 2 parqueaderos</p>
+      <p>Urbanización privada</p>
+      <p class="precio">Precio: $79.900</p>
+      <p> <b> Entrada: $3.000 (Entrada Negociable)  </b> </p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $793 </p>
+      <p>Cuotas mensuales: 18 años: $650</p>
+    </div>
+  </div>
+
+  <!-- CASA 6 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa6/foto1.jpg" alt="">
+      <img src="imagenes/casa6/foto2.jpg" alt="">
+      <img src="imagenes/casa6/foto3.jpg" alt="">
+      <img src="imagenes/casa6/foto4.jpg" alt="">
+      <img src="imagenes/casa6/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa Moderna - Guamani</h2>
+      <p><b>Descripción:</b> 2 habitaciones • 2 baños • 88,93 m² </p>
+      <p class="precio">Precio: $44.000</p>
+      <p> <b> Entrada: $2.200 (Entrada Negociable)  </b> </p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $396</p>
+      <p>Cuotas mensuales: 18 años: $325</p>
+    </div>
+  </div>
+
+  <!-- CASA 7 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa7/foto1.jpg" alt="">
+      <img src="imagenes/casa7/foto2.jpg" alt="">
+      <img src="imagenes/casa7/foto3.jpg" alt="">
+      <img src="imagenes/casa7/foto4.jpg" alt="">
+      <img src="imagenes/casa7/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa familiar- Carapungo</h2>
+      <p><b>Descripción:</b> 4 habitaciones • 4 baño • patio semicubierto - parqueadero • 127,93 m²</p>
+      <p>Independiente</p>
+      <p class="precio">Precio: $68.700</p>
+      <p> <b> Entrada: $3.000 (Entrada Negociable) </b> </p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $697</p>
+      <p>Cuotas mensuales: 18 años: $569</p>
+    </div>
+  </div>
+
+  <!-- CASA 8 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa8/foto1.jpg" alt="">
+      <img src="imagenes/casa8/foto2.jpg" alt="">
+      <img src="imagenes/casa8/foto3.jpg" alt="">
+      <img src="imagenes/casa8/foto4.jpg" alt="">
+      <img src="imagenes/casa8/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa rentera - chillogallo </h2>
+      <p><b>Descripción:</b> 2 habitaciones • 1 baños - 2 locales comerciales - parqueadero • 150 m² </p>
+      <p>Independiente - Comercial</p>
+      <p class="precio">Precio: $42.500</p>
+      <p> <b> Entrada: $2.200 (Entrada Negociable)  </b> </p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $393</p>
+      <p>Cuotas mensuales: 18 años: $325</p>
+    </div>
+  </div>
+
+  <!-- CASA 9 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa9/foto1.jpg" alt="">
+      <img src="imagenes/casa9/foto2.jpg" alt="">
+      <img src="imagenes/casa9/foto3.jpg" alt="">
+      <img src="imagenes/casa9/foto4.jpg" alt="">
+      <img src="imagenes/casa9/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa moderna - Calderon</h2>
+      <p><b>Descripción:</b> 2 habitaciones • 2 baños - parqueadero - jardin • 52 m² </p>
+      <p>Urbanización privada</p>
+      <p class="precio">Precio: $45.500</p>
+      <p><b> Entrada: $2.200 (Entrada Negociable) </b></p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $496</p>
+      <p>Cuotas mensuales: 18 años: $406</p>
+    </div>
+  </div>
+
+  <!-- CASA 10 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa10/foto1.jpg" alt="">
+      <img src="imagenes/casa10/foto2.jpg" alt="">
+      <img src="imagenes/casa10/foto3.jpg" alt="">
+      <img src="imagenes/casa10/foto4.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa por entrenar - Mitad del mundo</h2>
+      <p><b>Descripción:</b> 3 habitaciones • 3 baños - parqueadero - jardin  • 286 m²</p>
+      <p>Independiente</p>
+      <p class="precio">Precio: $92.000</p>
+      <p><b>  Entrada: $3.500 (Entrada Negociable) </b></p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $892</p>
+      <p>Cuotas mensuales: 18 años: $732</p>
+    </div>
+  </div>
+
+  <!-- CASA 11 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa11/foto1 .jpg" alt="">
+      <img src="imagenes/casa11/foto2.jpg" alt="">
+      <img src="imagenes/casa11/foto3.jpg" alt="">
+      <img src="imagenes/casa11/foto4.jpg" alt="">
+      <img src="imagenes/casa11/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa Moderna - Tumbaco</h2>
+      <p><b>Descripción:</b> 3 habitaciones • 3 baños - jardin - parqueadero • 144 m²</p>
+      <p>Urbanización privada</p>
+      <p class="precio">Precio: $135.000</p>
+      <p><b>Entrada: $4.100 (Entrada Negociable) </b></p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $1.486 </p>
+      <p>Cuotas mensuales: 18 años: $1.220</p>
+    </div>
+  </div>
+
+  <!-- CASA 12 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa12/foto1.jpg" alt="">
+      <img src="imagenes/casa12/foto2.jpg" alt="">
+      <img src="imagenes/casa12/foto3.jpg" alt="">
+      <img src="imagenes/casa12/foto4.jpg" alt="">
+      <img src="imagenes/casa12/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Departamento moderno - Inca</h2>
+      <p><b>Descripción:</b> 3 habitaciones • 1 baño - patio - parqueadero• 106 m² </p>
+      <p>Condominio</p>
+      <p class="precio">Precio: $49.900</p>
+      <p><b> Entrada: $2.600 (Entrada Negociable) </b></p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $496 </p>
+      <p>Cuotas mensuales: 18 años: $406</p>
+    </div>
+  </div>
+
+  <!-- CASA 13 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa13/foto1.jpg" alt="">
+      <img src="imagenes/casa13/foto2.jpg" alt="">
+      <img src="imagenes/casa13/foto3.jpg" alt="">
+      <img src="imagenes/casa13/foto4.jpg" alt="">
+      <img src="imagenes/casa13/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa Urbana - San carlos</h2>
+      <p><b>Descripción:</b> 3 habitaciones • 2 baños - parqueadero• 243 m² </p>
+      <p>Independiente</p>
+      <p class="precio">Precio: $109.000</p>
+      <p><b>Entrada: $3.800 (Entrada Negociable) </b></p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $991 </p>
+      <p>Cuotas mensuales: 18 años: $813</p>
+    </div>
+  </div>
+
+  <!-- CASA 14 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa14/foto1.jpg" alt="">
+      <img src="imagenes/casa14/foto2.jpg" alt="">
+      <img src="imagenes/casa14/foto3.jpg" alt="">
+      <img src="imagenes/casa14/foto4.jpg" alt="">
+      <img src="imagenes/casa14/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa de Campo - La ecuatoriana</h2>
+      <p><b>Descripción:</b> 3 habitaciones • 1 baño - parqueadero • 112,50 m²</p>
+      <p>Independiente</p>
+      <p class="precio">Precio: $55.000</p>
+      <p><b> Entrada: $2.600 (Entrada Negociable) </b></p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $595</p>
+      <p>Cuotas mensuales: 18 años: $488</p>
+    </div>
+  </div>
+
+  <!-- CASA 15 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa15/foto1.jpg" alt="">
+      <img src="imagenes/casa15/foto2.jpg" alt="">
+      <img src="imagenes/casa15/foto3.jpg" alt="">
+      <img src="imagenes/casa15/foto4.jpg" alt="">
+      <img src="imagenes/casa15/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa rentera - Solanda</h2>
+      <p><b>Descripción:</b> 5 habitaciones • 3 baños • 196 m² </p>
+      <p>Independiente - Comercial</p>
+      <p class="precio">Precio: $64.700</p>
+      <p><b> Entrada: $2.280 (Entrada Negociable) </b></p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $595</p>
+      <p>Cuotas mensuales: 18 años: $488</p>
+    </div>
+  </div>
+
+  <!-- CASA 16 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa16/foto1.jpg" alt="">
+      <img src="imagenes/casa16/foto2.jpg" alt="">
+      <img src="imagenes/casa16/foto3.jpg" alt="">
+      <img src="imagenes/casa16/foto4.jpg" alt="">
+      <img src="imagenes/casa16/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa Tradicional - La ecuatoriana</h2>
+      <p><b>Descripción:</b> 3 habitaciones • 2 baños - parqueadero • 77 m² </p>
+      <p>Independiente</p>
+      <p class="precio">Precio: $55.000</p>
+      <p><b> Entrada: $2.600 (Entrada Negociable)</b></p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $496</p>
+      <p>Cuotas mensuales:  años: $406</p>
+    </div>
+  </div>
+
+  <!-- CASA 17 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa17/foto1.jpg" alt="">
+      <img src="imagenes/casa17/foto2.jpg" alt="">
+      <img src="imagenes/casa17/foto3.jpg" alt="">
+      <img src="imagenes/casa17/foto4.jpg" alt="">
+      <img src="imagenes/casa17/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Departamento - Platimun plaza</h2>
+      <p><b>Descripción:</b> 2 habitaciones • 1 baños - sala - comedor - parqueadero • 71 m² </p>
+      <p class="precio">Precio: $70.000</p>
+      <p>Independiente</p>
+      <p><b>Entrada: $3.000 (Entrada Negociable) </b></p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $697 </p>
+      <p>Cuotas mensuales: 18 años: $569</p>
+    </div>
+  </div>
+
+  <!-- CASA 18 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa18/foto1.jpg" alt="">
+      <img src="imagenes/casa18/foto2.jpg" alt="">
+      <img src="imagenes/casa18/foto3.jpg" alt="">
+      <img src="imagenes/casa18/foto4.jpg" alt="">
+      <img src="imagenes/casa18/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa remodelada - Quitumbe</h2>
+      <p><b>Descripción:</b> 3 habitaciones • 2 baños • 100 m²</p>
+      <p class="precio">Precio: $43.000</p>
+      <p>Independiente</p>
+      <p><b> Entrada: $2.200 (Entrada Negociable) </b></p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $396</p>
+      <p>Cuotas mensuales:  18 años: $325</p>
+    </div>
+  </div>
+
+  <!-- CASA 19 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa19/foto1.jpg" alt="">
+      <img src="imagenes/casa19/foto2.jpg" alt="">
+      <img src="imagenes/casa19/foto3.jpg" alt="">
+      <img src="imagenes/casa19/foto4.jpg" alt="">
+      <img src="imagenes/casa19/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa por estrenar - La pulida</h2>
+      <p><b>Descripción:</b> 3 habitaciones • 2 baño - sala - cocina moderna  • 93 m² </p>
+      <p>Urbanización privada</p>
+      <p class="precio">Precio: $57.500</p>
+      <p> <b> Entrada: $2.600 (Entrada Negociable)   </b></p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $595</p>
+      <p>Cuotas mensuales: 18 años: $488</p>
+    </div>
+  </div>
+
+  <!-- CASA 20 -->
+  <div class="casa">
+    <div class="imagenes">
+      <img src="imagenes/casa20/foto1.jpg" alt="">
+      <img src="imagenes/casa20/foto2.jpg" alt="">
+      <img src="imagenes/casa20/foto3.jpg" alt="">
+      <img src="imagenes/casa20/foto4.jpg" alt="">
+      <img src="imagenes/casa20/foto5.jpg" alt="">
+    </div>
+    <div class="info">
+      <h2>Casa Amplia - Carcelen</h2>
+      <p><b>Descripción:</b> 3 habitaciones • 3 baños  •  parqueaderos • 153 m² </p>
+      <p>Urbanización privada</p>
+      <p class="precio">Precio: $68.000</p>
+      <p> <b> Entrada: $3.000 (Entrada Negociable)</b></p>
+      <p>Tiempo de pago: 13 y 18 años</p>
+      <p>Cuotas mensuales: 13 años: $697</p>
+      <p>Cuotas mensuales: 18 años: $569</p>
+    </div>
+  </div>
+
+</section>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const overlay = document.createElement("div");
+    overlay.style.cssText = `
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0,0,0,0.5);
+      z-index: 9999;
+    `;
+
+    const box = document.createElement("div");
+    box.style.cssText = `
+      background: white;
+      padding: 20px 25px;
+      border-radius: 10px;
+      text-align: center;
+      max-width: 450px;
+      font-family: Arial, sans-serif;
+    `;
+
+    box.innerHTML = `
+      <h2 style="color:#2c3e50;">¡Bienvenido a Corporación SH!</h2>
+      <p style="color:#555; line-height:1.4;">
+        Gracias por visitar nuestro catálogo de propiedades. <br>
+        Explora las mejores opciones para ti y tu familia. Propiedades desde <strong>$40.000</strong> hasta <strong>$150.000</strong>.<br>
+        Financiamiento directo disponible. aqui puedes pagar tu propiedad mientras la usas 
+        <br> Trabajamos con diferentes inmobilarias, a nivel nacional
+      </p>
+      <button id="cerrar" style="
+        background:#27ae60;
+        color:white;
+        border:none;
+        padding:10px 20px;
+        border-radius:6px;
+        cursor:pointer;
+        font-weight:bold;
+        margin-top:10px;
+      ">Entrar</button>
+    `;
+
+    overlay.appendChild(box);
+    document.body.appendChild(overlay);
+
+    document.getElementById("cerrar").addEventListener("click", () => {
+      overlay.remove();
+    });
+  });
+  </script>
+
+
+
+
+
+<footer>
+  <p>&copy; 2025 Corporación SH. Todos los derechos reservados.</p>
+</footer>
+
+
+</body>
+</html>
+
+ 
